@@ -48,9 +48,9 @@ The main panel displays three outputs:
 
 1. Solution: the probability statement in full mathematical notation rendered via MathJax, for example $X \sim \mathcal{N}(\mu = 0,\, \sigma^2 = 1)$ and $P(X \leq 1) = 0.8413$, computed to four decimal places using R's built-in distribution functions (`pbeta`, `pbinom`, `pnorm`, etc.).
 
-2. Plot: a density or mass function plot with the relevant region shaded, rendered using `ggplot2` graphics and displayed with a loading spinner via `shinycssloaders` [@shinycssloaders].
+2. Plot: either a probability density function (PDF) or probability mass function (PMF) plot with the relevant region shaded, or a cumulative distribution function (CDF) plot with dashed reference lines and a highlighted point marking the cumulative probability at the chosen value. Students can switch between the two views via a toggle displayed above the plot. Both plot types are rendered using `ggplot2` graphics and displayed with a loading spinner via `shinycssloaders` [@shinycssloaders].
 
-3. Details: the probability density function (PDF) or probability mass function (PMF) in display-style mathematical notation, followed by the expectation $E(X)$, standard deviation $SD(X)$, and variance $Var(X)$, all evaluated numerically at the current parameter values.
+3. Details: the PDF or PMF in display-style mathematical notation, followed by the expectation $E(X)$, standard deviation $SD(X)$, and variance $Var(X)$, all evaluated numerically at the current parameter values.
 
 ## Statistics 201: Confidence Intervals and Hypothesis Tests
 
