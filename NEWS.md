@@ -1,9 +1,28 @@
 # statistics-101 NEWS
 
-## Development version
+## v2.0.0 (2026-12-02)
+
+Release accompanying the JOSE paper, incorporating the remaining changes from
+the peer review.
 
 - Migrated hosting from shinyapps.io to Posit Connect Cloud; updated links to
-  the live apps (README, sidebar footer, paper)
+  the live apps (README, sidebar footer, paper) and removed the shinyapps.io
+  deployment configuration
+- Moved the link to the companion guide to the top of the sidebar panel (#18)
+- Added server-level smoke tests using `shiny::testServer()` and removed tests
+  that only exercised base R functions (#12, #15)
+- Fixed the test directory path in `tests/testthat.R` so that the tests can be
+  run from the repository root
+- Added a GitHub Actions workflow that runs the tests on every push and pull
+  request to `master` (#16, #17)
+- README: added instructions to run the app directly from GitHub with
+  `shiny::runGitHub()` (#18)
+- Paper: added references to existing interactive tools for teaching
+  statistics (#14), described the CDF view (#18), updated the author
+  affiliation (ISBA/LIDAM, UCLouvain), corrected the formatting of the
+  references (capitalization, author names, publishers, page numbers, and
+  editions), updated the AI writing assistance statement, and fixed minor
+  typos
 
 ## v1.0.1 (2026-05-26)
 
