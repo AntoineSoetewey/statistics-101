@@ -22,7 +22,7 @@ bibliography: paper.bib
 
 Statistics 101, 201, and 202 are three open-source interactive web applications built with R [@R] and Shiny [@shiny] to support the teaching of introductory statistics and probability. The apps are intended to help students carry out common statistical computations (computing probabilities from standard probability distributions, constructing confidence intervals, conducting hypothesis tests, and fitting simple linear regression models) without requiring prior knowledge of R or any other programming language. Each app provides numerical results, plots rendered with `ggplot2` [@ggplot2], and inline mathematical derivations typeset with MathJax [@cervone2012mathjax], so that computation and statistical reasoning appear side by side in a single interface.
 
-The suite was developed during the author's doctoral research and teaching assistantship at UCLouvain and continues to be used as an invited lecturer at UCLouvain and UNamur in courses on probability, inferential statistics, and linear regression. The three apps are organised around a broad pedagogical progression: Statistics 101 introduces probability distributions and their properties; Statistics 201 addresses confidence intervals and hypothesis tests; and Statistics 202 covers the simple linear model. All three apps are freely accessible online and their source code is released under a MIT license.
+The suite was developed during the author's doctoral research and teaching assistantship at UCLouvain, and the author continues to use it as an invited lecturer at UCLouvain and UNamur in courses on probability, inferential statistics, and linear regression. The three apps are organised around a broad pedagogical progression: Statistics 101 introduces probability distributions and their properties; Statistics 201 addresses confidence intervals and hypothesis tests; and Statistics 202 covers the simple linear model. All three apps are freely accessible online and their source code is released under an MIT license.
 
 # Statement of Need
 
@@ -77,7 +77,7 @@ Below the text output, a `ggplot2` plot shows the relevant sampling distribution
 
 ## Statistics 202: Simple Linear Regression
 
-Statistics 202 ([github.com/AntoineSoetewey/statistics-202](https://github.com/AntoineSoetewey/statistics-202)) is designed to help students fit a simple linear regression model $y = \beta_0 + \beta_1 x + \varepsilon$ to data entered directly in the browser. The app accepts comma-separated numeric values for the predictor $x$ and the response $y$, checks that the two vectors are of equal length and that $x$ contains more than one distinct value. The fitted model is computed via `lm()` in R.
+Statistics 202 ([github.com/AntoineSoetewey/statistics-202](https://github.com/AntoineSoetewey/statistics-202)) is designed to help students fit a simple linear regression model $y = \beta_0 + \beta_1 x + \varepsilon$ to data entered directly in the browser. The app accepts comma-separated numeric values for the predictor $x$ and the response $y$, and checks that the two vectors are of equal length and that $x$ contains more than one distinct value. The fitted model is computed via `lm()` in R.
 
 The main panel presents the following sequence of outputs:
 
@@ -89,7 +89,7 @@ followed by $\hat{\beta}_0 = \bar{y} - \hat{\beta}_1 \bar{x}$, both rendered in 
 4. R output: the full `summary(lm(...))` output, including coefficient estimates, standard errors, $t$-statistics, $p$-values, and adjusted $R^2$.
 5. Interactive regression plot: a scatter plot with the fitted line and an optional confidence band, rendered with `ggplot2` and made interactive via plotly [@plotly].
 6. Interpretation: a plain-language reading of $\hat{\beta}_0$ and $\hat{\beta}_1$, adapted to the user-supplied axis labels and conditioned on whether each coefficient is significantly different from zero at the 5% level.
-7. Assumption diagnostics: a collapsible panel containing the six model-checking plots produced by `performance::check_model()` [@performance], covering linearity, homoscedasticity, influential observations and normality of residuals.
+7. Assumption diagnostics: a collapsible panel containing the six model-checking plots produced by `performance::check_model()` [@performance], covering linearity, homoscedasticity, influential observations, and normality of residuals.
 8. Downloadable report: an HTML report of the analysis, generated from an R Markdown [@rmarkdown2018; @rmarkdown2020; @rmarkdown2025] template, with an option to include or hide the underlying R code.
 
 # Pedagogical Design
@@ -104,17 +104,17 @@ The apps were originally developed in response to a practical difficulty observe
 
 # Availability and Reproducibility
 
-All three apps are hosted on [Posit Connect Cloud](https://connect.posit.cloud/) and their source code is publicly available on GitHub under a MIT license:
+All three apps are hosted on [Posit Connect Cloud](https://connect.posit.cloud/) and their source code is publicly available on GitHub under an MIT license:
 
 - Statistics 101: [live app](https://antoinesoetewey-statistics-101.share.connect.posit.cloud/) | [github.com/AntoineSoetewey/statistics-101](https://github.com/AntoineSoetewey/statistics-101)
 - Statistics 201: [live app](https://antoinesoetewey-statistics-201.share.connect.posit.cloud/) | [github.com/AntoineSoetewey/statistics-201](https://github.com/AntoineSoetewey/statistics-201)
 - Statistics 202: [live app](https://antoinesoetewey-statistics-202.share.connect.posit.cloud/) | [github.com/AntoineSoetewey/statistics-202](https://github.com/AntoineSoetewey/statistics-202)
 
-Each app's GitHub repository includes a README file with instructions on how to use the app, the dependencies, instructions for local deployment and a link to the live version.
+Each app's GitHub repository includes a README file with instructions on how to use the app, the dependencies, instructions for local deployment, and a link to the live version.
 
 # Acknowledgements
 
-The author thanks Prof. Dominique Deprins and Prof. Eugen Pircalabelu for their comments on previous versions of the apps. The author is grateful to his PhD supervisors, Prof. Catherine Legrand and Prof. Michel Denuit, for their support and for allowing him to work on these apps during his doctoral studies at UCLouvain. The author also thanks the students at UCLouvain, without whom these apps would not exist. Finally, the authors thank the editor and the reviewers for comments that have been very helpful in revising a previous version of the present work.
+The author thanks Prof. Dominique Deprins and Prof. Eugen Pircalabelu for their comments on previous versions of the apps. The author is grateful to his PhD supervisors, Prof. Catherine Legrand and Prof. Michel Denuit, for their support and for allowing him to work on these apps during his doctoral studies at UCLouvain. The author also thanks the students at UCLouvain, without whom these apps would not exist. Finally, the author thanks the editor and the reviewers for comments that have been very helpful in revising a previous version of the present work.
 
 The author used ChatGPT to obtain suggestions for English phrasing and to improve clarity and readability during the writing process. All content was critically reviewed and finalized by the author.
 
