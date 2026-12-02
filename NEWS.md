@@ -1,5 +1,11 @@
 # statistics-101 NEWS
 
+## Development version
+
+- Paper: clarified the description of the null hypothesis input (Statistics
+  201) and of the assumption diagnostics (Statistics 202, now also citing
+  `see`), and harmonized spelling
+
 ## v2.0.0 (2026-12-02)
 
 Release accompanying the JOSE paper, incorporating the remaining changes from
