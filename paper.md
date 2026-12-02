@@ -12,7 +12,7 @@ authors:
     orcid: 0000-0001-8159-0804
     affiliation: 1
 affiliations:
-  - name: HEC Liège, ULiège, Rue Louvrex 14, 4000 Liège, Belgium
+  - name: Institute of Statistics, Biostatistics and Actuarial Science (ISBA) - Louvain Institute of Data Analysis and Modeling (LIDAM), UCLouvain, B-1348 Louvain-la-Neuve, Belgium
     index: 1
 date: 30 March 2026
 bibliography: paper.bib
