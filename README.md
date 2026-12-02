@@ -2,7 +2,7 @@
 
 A Shiny app to compute probabilities for the main probability distributions.
 
-**Live app:** https://antoinesoetewey.shinyapps.io/statistics-101/
+**Live app:** https://antoinesoetewey-statistics-101.share.connect.posit.cloud/
 
 **Companion guide:** https://statsandr.com/blog/a-guide-on-how-to-read-statistical-tables/
 

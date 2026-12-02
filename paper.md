@@ -104,11 +104,11 @@ The apps were originally developed in response to a practical difficulty observe
 
 # Availability and Reproducibility
 
-All three apps are hosted on [shinyapps.io](https://www.shinyapps.io/) and their source code is publicly available on GitHub under a MIT license:
+All three apps are hosted on [Posit Connect Cloud](https://connect.posit.cloud/) and their source code is publicly available on GitHub under a MIT license:
 
-- Statistics 101: [github.com/AntoineSoetewey/statistics-101](https://github.com/AntoineSoetewey/statistics-101)
-- Statistics 201: [github.com/AntoineSoetewey/statistics-201](https://github.com/AntoineSoetewey/statistics-201)
-- Statistics 202: [github.com/AntoineSoetewey/statistics-202](https://github.com/AntoineSoetewey/statistics-202)
+- Statistics 101: [live app](https://antoinesoetewey-statistics-101.share.connect.posit.cloud/) | [github.com/AntoineSoetewey/statistics-101](https://github.com/AntoineSoetewey/statistics-101)
+- Statistics 201: [live app](https://antoinesoetewey-statistics-201.share.connect.posit.cloud/) | [github.com/AntoineSoetewey/statistics-201](https://github.com/AntoineSoetewey/statistics-201)
+- Statistics 202: [live app](https://antoinesoetewey-statistics-202.share.connect.posit.cloud/) | [github.com/AntoineSoetewey/statistics-202](https://github.com/AntoineSoetewey/statistics-202)
 
 Each app's GitHub repository includes a README file with instructions on how to use the app, the dependencies, instructions for local deployment and a link to the live version.
 
