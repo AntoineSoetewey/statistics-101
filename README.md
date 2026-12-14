@@ -6,6 +6,8 @@ A Shiny app to compute probabilities for the main probability distributions.
 
 **Companion guide:** https://statsandr.com/blog/a-guide-on-how-to-read-statistical-tables/
 
+**Part of a suite:** Statistics 101 is one of three Shiny apps, with [Statistics 201](https://github.com/AntoineSoetewey/statistics-201) and [Statistics 202](https://github.com/AntoineSoetewey/statistics-202), described in a paper for the [Journal of Open Source Education](https://jose.theoj.org/). The paper and the three apps are gathered in the parent repository [statistics-101-201-202](https://github.com/AntoineSoetewey/statistics-101-201-202).
+
 ---
 
 ## Purpose and Overview
