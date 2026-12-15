@@ -2,6 +2,10 @@
 
 ## Development version
 
+- Moved the JOSE paper (`paper.md`, `paper.bib`) and its draft PDF workflow to
+  the parent repository
+  [statistics-101-201-202](https://github.com/AntoineSoetewey/statistics-101-201-202),
+  which gathers the three apps as git submodules
 - Paper: clarified the description of the null hypothesis input (Statistics
   201) and of the assumption diagnostics (Statistics 202, now also citing
   `see`), and harmonized spelling
