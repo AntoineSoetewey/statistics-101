@@ -1,12 +1,14 @@
 # statistics-101
 
+[![DOI](https://jose.theoj.org/papers/10.21105/jose.00372/status.svg)](https://doi.org/10.21105/jose.00372)
+
 A Shiny app to compute probabilities for the main probability distributions.
 
 **Live app:** https://antoinesoetewey-statistics-101.share.connect.posit.cloud/
 
 **Companion guide:** https://statsandr.com/blog/a-guide-on-how-to-read-statistical-tables/
 
-**Part of a suite:** Statistics 101 is one of three Shiny apps, with [Statistics 201](https://github.com/AntoineSoetewey/statistics-201) and [Statistics 202](https://github.com/AntoineSoetewey/statistics-202), described in a paper for the [Journal of Open Source Education](https://jose.theoj.org/). The paper and the three apps are gathered in the parent repository [statistics-101-201-202](https://github.com/AntoineSoetewey/statistics-101-201-202).
+**Part of a suite:** Statistics 101 is one of three Shiny apps, with [Statistics 201](https://github.com/AntoineSoetewey/statistics-201) and [Statistics 202](https://github.com/AntoineSoetewey/statistics-202), described in a [paper](https://doi.org/10.21105/jose.00372) published in the [Journal of Open Source Education](https://jose.theoj.org/). The paper and the three apps are gathered in the parent repository [statistics-101-201-202](https://github.com/AntoineSoetewey/statistics-101-201-202).
 
 ---
 
@@ -87,6 +89,14 @@ This app is part of a set of three complementary Shiny applications developed fo
 - **statistics-101** — compute probabilities for the main probability distributions: https://github.com/AntoineSoetewey/statistics-101 (this app)
 - **statistics-201** — perform statistical inference on mean(s), proportion(s), and variance(s): https://github.com/AntoineSoetewey/statistics-201
 - **statistics-202** — simple linear regression by hand: https://github.com/AntoineSoetewey/statistics-202
+
+---
+
+## Citation
+
+If you use this app in your teaching or research, please cite the paper:
+
+> Soetewey, A. (2026). Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression. *Journal of Open Source Education*, 9(106), 372. https://doi.org/10.21105/jose.00372
 
 ---
 
