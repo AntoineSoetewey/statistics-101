@@ -2,6 +2,8 @@
 
 ## Development version
 
+- Added `CITATION.cff` and the DOI of the published JOSE paper
+  (<https://doi.org/10.21105/jose.00372>) in the README
 - Moved the JOSE paper (`paper.md`, `paper.bib`) and its draft PDF workflow to
   the parent repository
   [statistics-101-201-202](https://github.com/AntoineSoetewey/statistics-101-201-202),
